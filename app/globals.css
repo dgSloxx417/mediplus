@@ -554,9 +554,19 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-white text-foreground;
+    @apply bg-dark-300 text-foreground;
   }
   html {
     @apply font-sans;
+  }
+  h1 {
+    font-weight: 700;
+    font-size: 2rem;
+  }
+  p {
+    color: #8E9DAA;
+  }
+  p.text-xl.font-bold {
+    color: #ffffff;
   }
 }
